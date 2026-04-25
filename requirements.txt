@@ -1,0 +1,7 @@
+pandas
+streamlit
+openpyxl
+unidecode
+pytest
+pysqlite3-binary
+watchdog

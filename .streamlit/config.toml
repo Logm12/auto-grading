@@ -1,0 +1,11 @@
+[server]
+# Vô hiệu hóa CORS và XSRF để tránh lỗi 400 khi upload file ở môi trường local
+enableCORS = false
+enableXsrfProtection = false
+
+# Tăng giới hạn dung lượng file nếu cần (mặc định là 200MB)
+maxUploadSize = 200
+
+[browser]
+# Đảm bảo trình duyệt luôn trỏ đúng về địa chỉ server
+gatherUsageStats = false
